@@ -59,7 +59,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "de.sharko_it.nura"
+        applicationId "de.sharko_it.sattklar"
         // The health package's Health Connect client requires API 26; Flutter's
         // default is 24, so the floor is pinned here.
         //

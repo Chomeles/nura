@@ -1,9 +1,9 @@
 class URLConst {
   static const paCompendium2011URL = "https://pacompendium.com/";
   static const privacyPolicyURLEn =
-      "https://sharko-it.de/nura/privacy?lang=en";
+      "https://sharko-it.de/sattklar/privacy?lang=en";
   static const privacyPolicyURLDe =
-      "https://sharko-it.de/nura/privacy";
+      "https://sharko-it.de/sattklar/privacy";
 
   /// The privacy policy to open for [languageCode], English by default.
   ///

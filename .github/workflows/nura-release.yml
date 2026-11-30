@@ -53,8 +53,8 @@ jobs:
           flutter build ios --flavor full --release --no-codesign
           mkdir -p build/ios/ipa/Payload
           cp -r build/ios/iphoneos/Runner.app build/ios/ipa/Payload/
-          cd build/ios/ipa && zip -r nura-ios-unsigned.ipa Payload
+          cd build/ios/ipa && zip -r sattklar-ios-unsigned.ipa Payload
       - uses: actions/upload-artifact@v4
         with:
-          name: nura-ios-ipa
-          path: build/ios/ipa/nura-ios-unsigned.ipa
+          name: sattklar-ios-ipa
+          path: build/ios/ipa/sattklar-ios-unsigned.ipa
